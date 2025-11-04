@@ -18,5 +18,6 @@ function hitung() {
   //langkah 5:menghitung hasil
   document.getElementById("hasil"). innerHTML = ` 
   subtotal : Rp ${subtotal} <br>
+  Diskon(${diskon}%):-Rp ${potongan}<dr>
   `
 }
